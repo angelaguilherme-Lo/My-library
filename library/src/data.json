@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "title": "The Bible",
+    "author": "Various Authors",
+    "isbn": "9780840700018",
+    "year": 1982,
+    "language": "Various",
+    "score": 10,
+    "subjects": ["Religion", "History"],
+    "cover": "/cover/bible.jpeg"
+  },
+  {
+    "id": 2,
+    "title": "Love in the Time of Cholera",
+    "author": "Gabriel García Márquez",
+    "isbn": "9780141032429",
+    "year": 1985,
+    "language": "Spanish",
+    "score": 9,
+    "subjects": ["Romance", "Literary Fiction"],
+    "cover": "/cover/cholera.jpg"
+  },
+  {
+    "id": 3,
+    "title": "The Da Vinci Code",
+    "author": "Dan Brown",
+    "isbn": "9780385504201",
+    "year": 2003,
+    "language": "English",
+    "score": 8,
+    "subjects": ["Mystery", "Thriller"],
+    "cover": "/cover/davinci.jpg"
+  },
+  {
+    "id": 4,
+    "title": "The Book of Enoch",
+    "author": "Unknown (Attributed to Enoch)",
+    "isbn": "9781515436171",
+    "year": 300,
+    "language": "Hebrew",
+    "score": 7,
+    "subjects": ["Religion", "Ancient Text"],
+    "cover": "/cover/enoch.jpg"
+  },
+  {
+    "id": 5,
+    "title": "The Girl from the Sea",
+    "author": "Sophia de Mello Breyner Andresen",
+    "isbn": "9781912868032",
+    "year": 2019,
+    "language": "English",
+    "score": 8,
+    "subjects": ["Fantasy", "Short Stories"],
+    "cover": "/cover/girl-sea.jpg"
+  },
+  {
+    "id": 6,
+    "title": "The Book of Jasher",
+    "author": "Unknown",
+    "isbn": "9781617200823",
+    "year": 1840,
+    "language": "Hebrew",
+    "score": 7,
+    "subjects": ["Religion", "Ancient Text"],
+    "cover": "/cover/jasher.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Antiquities of the Jews",
+    "author": "Flavius Josephus",
+    "isbn": "9781609772949",
+    "year": 94,
+    "language": "Greek",
+    "score": 8,
+    "subjects": ["History", "Religion"],
+    "cover": "/cover/josephus.jpg"
+  },
+  {
+    "id": 8,
+    "title": "The Maias",
+    "author": "Eça de Queirós",
+    "isbn": "9781847498601",
+    "year": 1888,
+    "language": "Portuguese",
+    "score": 8,
+    "subjects": ["Classic", "Drama"],
+    "cover": "/cover/maias.jpg"
+  },
+  {
+    "id": 9,
+    "title": "The Arabian Nights",
+    "author": "Anonymous",
+    "isbn": "9781408827765",
+    "year": 2013,
+    "language": "Arabic",
+    "score": 9,
+    "subjects": ["Folklore", "Mythology"],
+    "cover": "/cover/nights.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Behold a Pale Horse",
+    "author": "Milton William Cooper",
+    "isbn": "9780929385228",
+    "year": 1991,
+    "language": "English",
+    "score": 6,
+    "subjects": ["Politics", "Conspiracy"],
+    "cover": "/cover/pale-horse.jpg"
+  }
+]
